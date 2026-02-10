@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Valentine Proposal 💖</title>
+    <!-- Google Fonts: Romantic handwritten + clean combo -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <!-- Link to stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Animated background with floating hearts and falling flowers -->
+    <div class="background">
+        <div class="floating-hearts"></div>
+        <div class="falling-flowers"></div>
+    </div>
+
+    <!-- Main content container -->
+    <div class="container">
+        <h1 class="title">Happy Valentine's Day, My Love! 💕</h1>
+        
+        <!-- Animated envelope centerpiece -->
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+            <div class="letter" id="letter">
+                <p>Will you be my Valentine? 💌</p>
+            </div>
+        </div>
+        
+        <!-- Buttons (hidden initially, shown after envelope opens) -->
+        <div class="buttons" id="buttons" style="display: none;">
+            <button class="btn yes-btn" id="yes-btn">YES 💖</button>
+            <button class="btn no-btn" id="no-btn">NO 🙄</button>
+        </div>
+        
+        <!-- Optional sound toggle -->
+        <button class="sound-toggle" id="sound-toggle">🔊 Enable Sounds</button>
+    </div>
+
+    <!-- Hidden audio elements for sounds -->
+    <audio id="pop-sound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav"></audio> <!-- Placeholder pop sound; replace with free audio URL if needed -->
+    <audio id="kiss-sound" src="https://www.soundjay.com/misc/sounds/kiss.wav"></audio> <!-- Placeholder kiss sound -->
+    <audio id="sparkle-sound" src="https://www.soundjay.com/misc/sounds/sparkle.wav"></audio> <!-- Placeholder sparkle sound -->
+
+    <!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
